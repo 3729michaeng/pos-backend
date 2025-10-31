@@ -43,11 +43,25 @@ class MenuItemSeeder extends Seeder
             ['name' => 'French Fries Large', 'price' => 99.00, 'category' => 'Others'],
             ['name' => 'Snacks Platters', 'price' => 99.00, 'category' => 'Others'],
 
-
             ['name' => 'Juice 22oz', 'price' => 25.00, 'category' => 'Drinks'],
             ['name' => 'Juice 1L Pitcher', 'price' => 49.00, 'category' => 'Drinks'],
             ['name' => 'Coca-Cola', 'price' => 25.00, 'category' => 'Drinks'],
             ['name' => 'Pinoy Cola', 'price' => 20.00, 'category' => 'Drinks'],
+
+            ['name' => 'Iced Coffee', 'price' => 59.00, 'category' => 'Coffee'],
+            ['name' => 'Cappucino Coffee', 'price' => 69.00, 'category' => 'Coffee'],
+            ['name' => 'Iced Caramel Macchiato', 'price' => 79.00, 'category' => 'Coffee'],
+            ['name' => 'Spanish Latte', 'price' => 69.00, 'category' => 'Coffee'],
+            ['name' => 'Insomnia Choco Latte', 'price' => 89.00, 'category' => 'Coffee'],
+
+            ['name' => 'Strawberry Cocoa Milk', 'price' => 79.00, 'category' => 'Non-Coffee'],
+            ['name' => 'Cheesecake Cocoa Milk', 'price' => 79.00, 'category' => 'Non-Coffee'],
+            ['name' => 'Blueberry Cheesecake', 'price' => 89.00, 'category' => 'Non-Coffee'],
+            ['name' => 'Strawberry Cheesecake', 'price' => 89.00, 'category' => 'Non-Coffee'],
+            ['name' => 'Ovaltine Fresh Milk', 'price' => 69.00, 'category' => 'Non-Coffee'],
+            ['name' => 'Matcha Strawberry Milk', 'price' => 79.00, 'category' => 'Non-Coffee'],
+            ['name' => 'Brown Sugar Matcha', 'price' => 79.00, 'category' => 'Non-Coffee'],
+            ['name' => 'Cocoa Caramel Milk', 'price' => 79.00, 'category' => 'Non-Coffee'],
         ];
 
         foreach ($menuItems as $item) {
